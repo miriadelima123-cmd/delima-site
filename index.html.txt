@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>DeLima | Beleza & Cosméticos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fdecef;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      color: #c02664;
+      text-align: center;
+    }
+    .produtos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .produto {
+      background: white;
+      border-radius: 12px;
+      padding: 15px;
+      text-align: center;
+    }
+    button {
+      background: #c02664;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    footer {
+      margin-top: 40px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<h1>DeLima | Beleza & Cosméticos</h1>
+
+<div class="produtos">
+  <div class="produto">
+    <h3>Perfume Floral</h3>
+    <p>R$ 199,00</p>
+    <button onclick="pedido('Perfume Floral - R$199')">Comprar</button>
+  </div>
+
+  <div class="produto">
+    <h3>Kit Maquiagem</h3>
+    <p>R$ 149,00</p>
+    <button onclick="pedido('Kit Maquiagem - R$149')">Comprar</button>
+  </div>
+
+  <div class="produto">
+    <h3>Creme Hidratante</h3>
+    <p>R$ 79,00</p>
+    <button onclick="pedido('Creme Hidratante - R$79')">Comprar</button>
+  </div>
+</div>
+
+<footer>
+  <p>📲 Faça seu pedido pelo WhatsApp</p>
+</footer>
+
+<script>
+function pedido(produto) {
+  const numero = "5562984238822"; // TROQUE PELO SEU WHATSAPP
+  const texto = `Olá! Quero comprar: ${produto}`;
+  const link = `https://wa.me/${numero}?text=${encodeURIComponent(texto)}`;
+  window.open(link, "_blank");
+}
+</script>
+
+</body>
+</html>
